@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device, initial scale=1.0">
+        <meta name="description" content="Campus Classroom Reservation and Management System">
+        <title>Campus Classroom Management</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+        <script src="index.js"></script>
+    </head>
+    <body>
+        <aside class="sidebar">
+            <a class="brand" href="#dashboard">
+            <span class="brand-mark">C</span>
+            <span><strong>CampusSpace</strong>
+            <small> ROOM MANAGEMENT</small></span> </a>
+            <p class="side-label"> WORKSPACE</p>
+            <nav class="side-nav">
+            <a class="nav-link active" href="#dashboard"><span>▦</span>Dashboard</a>
+            <a class="nav-link" href="#classrooms">
+                <span>▤</span> Classrooms
+            </a>
+            <a class="nav-link" href="#exams">
+                <span>◷</span> Exam updates <b id="noticeCount">1</b>
+            </a>
+<a class="nav-link" href="reservation"> <span>+</span>Make reservation</a>
+        </nav>
+<p class="side-label building-label"> CAMPUS BUILDINGS</p>
+<button class="building-link" data-building="Old Classroom"> <i class="old-dot"></i> Old Classroom <span>→</span></button>
+<button class="building-link" data-building="New Classroom"> <i class="new-dot"></i> New Classroom <span>→</span> </button>
+<div class="sidebar-bottom">
+    <div class="help-card">
+        <span>✦</span> <strong> Find a room faster</strong>
+        <p> Check room availability before walking acroos campus.</p>
+    </div>
+    <div class="profile">
+        <div class=" avatar">IT</div>
+        <div>
+            <strong>Campus user</strong>
+            <small> Information desk</small>
+        </div>
+    </div>
+</div>
+
+</aside>
+<main class="main" id="dashboard">
+    <header class="topbar">
+        <div class="mobile-brand">
+            <span class="brand-mark">C</span>
+            <strong>CampusSpace</strong>
+        </div>
+        <div class="breadcrumb"> Campus<span>/</span> 
+        <strong>Overview</strong></div>
+        <div class="top-actions"> <span id="todayLabel"></span> 
+        <button id="refreshButton" class="icon-button" title="Reset sample data">↻</button>
+    <div class="avatar">IT</div>
+    </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <p class="eyebrow"> CAMPUS FACILITIES</p>
+            <h1>
+                Find your room.<br> <span>Save your time.</span>
+            </h1>
+<p class="hero-copy">
+    Find available classrooms, check ongoings lessons, make reservations, and stay informed
+    about examination locaton changes.
+</p>
+
+        </div>
+
+<div class="hero-art" aria-hidden="true">
+    <div class="art-circle"></div>
+    <div class="art-building">
+        <i></i><i></i><i></i>
+        <i></i><i></i><i></i>
+        <b></b>
+    </div>
+    <span>✦</span>
+</div>
+
+    </section>
+<section class="stats">
+    <article class="stat-card"> 
+        <div class="stat-heading">
+        Available rooms <span class="stat-icon green">✓</span></div>
+        <strong id="availbleCount">0</strong>
+        <small>Ready to use now</small>
+    </article>
+<article class="stat-card">
+    <div class="stat-heading"> Occupied rooms<span class="stat-icon red">⌂</span> </div>
+    <strong id="occupiedCount">0</strong>
+    <small>Currently in use</small>
+</article>
+
+<article class="stat-card">
+    <div class="stat-heading">
+        Reserved rooms <span class="stat-icon amber">◷</span>
+    </div>
+    <strong id="reservedCount">0</strong>
+    <small>Booked for later</small>
+</article>
+
+<article class="stat-card">
+    <div class="stat-heading">
+        Total rooms <span class="stat-icon blue">▦</span>
+    </div>
+    <strong id="totalCount">0</strong>
+    <small>Across both buildings</small>
+</article>
+
+</section>
+
+<!--Examination Announcements-->
+
+</main>
+
+    </body>
+</html>
